@@ -1,0 +1,7 @@
+ ,Label,Area,Mean
+1,IF_NEG_01.tif (blue),1482752,25.9858
+2,IF_NEG_01.tif (red),1482752,1.5784
+3,IF_POS_01.tif (red),1482752,64.0450
+4,IF_POS_01.tif (blue),1482752,25.9858
+5,IF_TRT_01.tif (red),1482752,28.8132
+6,IF_TRT_01.tif (blue),1482752,25.9858
