@@ -25,7 +25,7 @@ Les deux rapports décrivent plusieurs paramètres expérimentaux et les méthod
 
 
 
-IMMUNOFLUORESCENCE (Membre C)
+IMMUNOFLUORESCENCE
 
 Images : IF\_NEG\_01, IF\_POS\_01, IF\_TRT\_01 (Fiji, ImageJ 1.54p).
 
@@ -80,7 +80,7 @@ LIMITES
 Un seul champ simule par condition, sans repetition biologique. On ne peut pas conclure a l'efficacite reelle du traitement.
 
 
-# Partie D : analyse Python
+# Analyse Python
 
 ## Qualité des données
 Le fichier brut contient 34 lignes. Nous avons retiré 2 doublons exacts (ca devient 32 lignes), 1 valeur vide (alors 31 lignes) et 1 pourcentage impossible de 140 % (et a la fin 30 lignes).
