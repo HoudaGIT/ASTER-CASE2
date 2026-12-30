@@ -1,0 +1,8 @@
+Parametres de comptage vivant/mort (Fiji, ImageJ 1.54p)
+Images : VIAB_BEFORE.tif, VIAB_AFTER.tif
+Canaux : green = cellules vivantes, red = cellules mortes
+Seuil : 80-255 (Dark background)
+Analyze Particles : Size 200-Infinity (pixels carres), Circularity 0.00-1.00
+Exclude on edges : oui ; Include holes : non
+Watershed : non
+Memes parametres pour les 4 comptages
